@@ -15,6 +15,7 @@
 - [Documentación](#documentación)
 - [Estado del proyecto](#estado-del-proyecto)
 - [Datos del estudiante](#datos-del-estudiante)
+- [Próximas mejoras](#próximas-mejoras)
 
 ## Descripción
 
@@ -78,3 +79,9 @@ python3 promedio_notas.py
 - Carrera: Ingenieria Informatica
 - Semestre: Sexto
 - Materia: Actualización Tecnológica
+
+## Próximas mejoras
+
+- Guardar los resultados de cada estudiante en un archivo.
+- Calcular el promedio de varios estudiantes en una sola ejecución.
+- Permitir cambiar la nota mínima de aprobación.
